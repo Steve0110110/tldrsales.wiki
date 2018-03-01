@@ -17,3 +17,9 @@ The second is the actual optin confirmation email that is sent to the user's ema
 The third document was the actual confirmation/onboarding email that is sent to the new subscriber after they have clicked on the email and confirmed that it is correct.  I am not completely satisfied with either of these communications, but they are better than the default messages.  Need to add a to-do of creating the social media pages for both facebook and instagram, as well as a "archive" for the user to explore as a "next step."
 
 I included the source code for the second and third messages to the repository for future use.
+
+Resources I used for research on how to accomplish these tasks are as follows:
+1. Mr. Digital on YouTube to see how to use MailChimp template creator: https://www.youtube.com/user/MrDigitalAu
+2. SendyPro blog with info for further study on authenticating emails and getting out of the SPAM folder: https://easysendy.com/blog/investigate-email-campaign-spam/
+3. Used social media icon pictures from this site: https://www.mail-signatures.com/articles/add-social-media-button-email-signature/
+4. Information about specific SPF records and DKIM domain key records procedures from the following: https://www.inmotionhosting.com/support/edu/everything-email/spam-prevention-techniques/spf-records-domain-keys-combating-spam
