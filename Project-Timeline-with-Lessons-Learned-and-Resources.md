@@ -9,3 +9,11 @@
 * 2/28/2018 3:29 PM - Working to verify domain with Amazon SES as a step to get out of the sandbox.  Used cPanel Advanced Zone Editor tool to create .txt domain name verification record and DKIM CNAME record sets.  Used TTL = 3600.
 
 * 2/28/2018 4:20 PM - Submitted request to SES to move from sandbox to production environment. Needed to review process for handling bounce/complaint process and found documentation in SendyPro describing the process.
+
+* 2/29/2018 5:30 AM - 3:10 PM - Generated three new documents in the "new newsletter subscription subscriber" flow.  The first was the initial webpage redirect message that follows immediately after the prospect enters their email to the subscription file which directs them to check their email spam/promotions folder for the confirmation. 
+
+The second is the actual optin confirmation email that is sent to the user's email address that was entered into the subscription form. This email initially was sent directly to the Gmail SPAM folder and displayed a "suspicious link" warning message.  After the revision it still goes to the SPAM folder but does not display the warning message any longer. Need to add a to-do on the project board on additional steps I can take to get the email into the "primary" folder on the first go.
+
+The third document was the actual confirmation/onboarding email that is sent to the new subscriber after they have clicked on the email and confirmed that it is correct.  I am not completely satisfied with either of these communications, but they are better than the default messages.  Need to add a to-do of creating the social media pages for both facebook and instagram, as well as a "archive" for the user to explore as a "next step."
+
+I included the source code for the second and third messages to the repository for future use.
