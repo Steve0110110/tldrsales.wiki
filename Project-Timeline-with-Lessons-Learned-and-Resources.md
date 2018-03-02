@@ -23,3 +23,4 @@ Resources I used for research on how to accomplish these tasks are as follows:
 2. SendyPro blog with info for further study on authenticating emails and getting out of the SPAM folder: https://easysendy.com/blog/investigate-email-campaign-spam/
 3. Used social media icon pictures from this site: https://www.mail-signatures.com/articles/add-social-media-button-email-signature/
 4. Information about specific SPF records and DKIM domain key records procedures from the following: https://www.inmotionhosting.com/support/edu/everything-email/spam-prevention-techniques/spf-records-domain-keys-combating-spam
+5. Customer forms modification page with descriptions of each template here: https://easysendy.com/docs/how-to-create-email-list-form-pages/
