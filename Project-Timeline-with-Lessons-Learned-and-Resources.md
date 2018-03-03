@@ -28,3 +28,5 @@ Resources I used for research on how to accomplish these tasks are as follows:
 * 3/3/2018 4:00 AM - Sent out first email to subscriber list of 8.  6 personal email accounts to test various actions and confirm everything is working correctly, and 2 buddies that have startups and whose feedback I have asked for.
 
 Found a useful tool to use before sending future emails at https://readable.io/text/ It's a good tool because it gives the readability index score of the email and serves as a simple editor by identifying passive voice, wordy sentences, and too-long words.
+
+Additional tool I intend to use for creating visual media is https://create.piktochart.com/  Ability to create presentations, infographics, etc for use of the site or in social media.
