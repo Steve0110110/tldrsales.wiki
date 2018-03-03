@@ -24,3 +24,7 @@ Resources I used for research on how to accomplish these tasks are as follows:
 3. Used social media icon pictures from this site: https://www.mail-signatures.com/articles/add-social-media-button-email-signature/
 4. Information about specific SPF records and DKIM domain key records procedures from the following: https://www.inmotionhosting.com/support/edu/everything-email/spam-prevention-techniques/spf-records-domain-keys-combating-spam
 5. Customer forms modification page with descriptions of each template here: https://easysendy.com/docs/how-to-create-email-list-form-pages/
+
+* 3/3/2018 4:00 AM - Sent out first email to subscriber list of 8.  6 personal email accounts to test various actions and confirm everything is working correctly, and 2 buddies that have startups and whose feedback I have asked for.
+
+Found a useful tool to use before sending future emails at https://readable.io/text/ It's a good tool because it gives the readability index score of the email and serves as a simple editor by identifying passive voice, wordy sentences, and too-long words.
