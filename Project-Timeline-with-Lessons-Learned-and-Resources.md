@@ -32,3 +32,5 @@ Resources I used for research on how to accomplish these tasks are as follows:
 Found a useful tool to use before sending future emails at https://readable.io/text/ It's a good tool because it gives the readability index score of the email and serves as a simple editor by identifying passive voice, wordy sentences, and too-long words.
 
 Additional tool I intend to use for creating visual media is https://create.piktochart.com/  Ability to create presentations, infographics, etc for use of the site or in social media.
+
+* 3/3/2018 - Achievement unlocked! First email campaign sent! Designed a basic website from scratch, configured email sending service, integrated an email sign up form onto site, formatted on-boarding emails correctly, created valuable content to share, incorporated action steps into email and had corresponding pages set up and linked, and sent the email to list of subscribers at a pre-determined time where it was successfully received by the intended recipients.
