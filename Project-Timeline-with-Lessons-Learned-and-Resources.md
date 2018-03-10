@@ -29,8 +29,12 @@ Resources I used for research on how to accomplish these tasks are as follows:
 
 * 3/3/2018 4:00 AM - Sent out first email to subscriber list of 8.  6 personal email accounts to test various actions and confirm everything is working correctly, and 2 buddies that have startups and whose feedback I have asked for.
 
+Additionally I published a "Tip of the Week" archive page and posted the article about sales and marketing "Pareto Power Tasks" at http://tldrsales.com/paretopowertasks/
+
 Found a useful tool to use before sending future emails at https://readable.io/text/ It's a good tool because it gives the readability index score of the email and serves as a simple editor by identifying passive voice, wordy sentences, and too-long words.
 
 Additional tool I intend to use for creating visual media is https://create.piktochart.com/  Ability to create presentations, infographics, etc for use of the site or in social media.
 
 * 3/3/2018 - Achievement unlocked! First email campaign sent! Designed a basic website from scratch, configured email sending service, integrated an email sign up form onto site, formatted on-boarding emails correctly, created valuable content to share, incorporated action steps into email and had corresponding pages set up and linked, and sent the email to list of subscribers at a pre-determined time where it was successfully received by the intended recipients.
+
+* 3/10/2018: Updated the tip of the week archive with the second newsletter about how sales is a process of disqualifying your potential customers.  http://tldrsales.com/salesdisqualification/
