@@ -37,4 +37,6 @@ Additional tool I intend to use for creating visual media is https://create.pikt
 
 * 3/3/2018 - Achievement unlocked! First email campaign sent! Designed a basic website from scratch, configured email sending service, integrated an email sign up form onto site, formatted on-boarding emails correctly, created valuable content to share, incorporated action steps into email and had corresponding pages set up and linked, and sent the email to list of subscribers at a pre-determined time where it was successfully received by the intended recipients.
 
-* 3/10/2018: Updated the tip of the week archive with the second newsletter about how sales is a process of disqualifying your potential customers.  http://tldrsales.com/salesdisqualification/
+* 3/10/2018: 5:00 AM - Updated the tip of the week archive with the second newsletter about how sales is a process of disqualifying your potential customers.  http://tldrsales.com/salesdisqualification/
+
+* 3/10/2018: 6:40 AM - Updated .htaccess file to set up 301 server redirect from old unsecure site to new and improved SSL https site. helpful resource to make the redirect was [here]
