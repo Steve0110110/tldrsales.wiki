@@ -39,4 +39,4 @@ Additional tool I intend to use for creating visual media is https://create.pikt
 
 * 3/10/2018: 5:00 AM - Updated the tip of the week archive with the second newsletter about how sales is a process of disqualifying your potential customers.  http://tldrsales.com/salesdisqualification/
 
-* 3/10/2018: 6:40 AM - Updated .htaccess file to set up 301 server redirect from old unsecure site to new and improved SSL https site. helpful resource to make the redirect was [here]
+* 3/10/2018: 6:40 AM - Updated .htaccess file to set up 301 server redirect from old unsecure site to new and improved SSL https site. helpful resource to make the redirect was [here](http://support.hostgator.com/articles/ssl-certificates/ssl-setup-use/i-have-purchased-a-ssl-from-you-now-how-do-i-use-it)
